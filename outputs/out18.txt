@@ -1,0 +1,6 @@
+Enter a String --Gagan 
+
+
+Series of String is --
+
+G Ga Gag Gaga Gagan a ag aga agan g ga gan a an n
